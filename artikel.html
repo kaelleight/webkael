@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Artikel Sky Watch</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      /* Background dua warna bertema langit dan atmosfer */
+      background: linear-gradient(90deg, #f5f7fa 50%, #90a4ae 50%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.4); /* Efek Kaca */
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 50px;
+      border-radius: 40px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      position: relative;
+    }
+
+    h1 {
+      color: #37474f;
+      font-weight: 800;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      margin-bottom: 20px;
+    }
+
+    .article-card {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 20px 30px;
+      text-decoration: none;
+      color: #455a64;
+      font-weight: 600;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+      border: 1px solid white;
+    }
+
+    .article-card:hover {
+      transform: scale(1.03);
+      background: white;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      color: #263238;
+    }
+
+    .icon {
+      font-size: 1.5rem;
+      margin-right: 20px;
+      width: 50px;
+      height: 50px;
+      background: #eceff1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+    }
+
+    .title-text {
+      flex-grow: 1;
+      font-size: 1.1rem;
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      opacity: 0.5;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 35px;
+      background: white;
+      color: #546e7a;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Laporan Pencemaran Lingkungan</h1>
+
+    <ul>
+      <li>
+        <a href="udara.html" class="article-card">
+          <div class="icon">☁️</div>
+          <div class="title-text">Pencemaran Udara</div>
+          <div class="arrow">→</div>
+        </a>
+      </li>
+      <li>
+        <a href="air.html" class="article-card">
+          <div class="icon">💧</div>
+          <div class="title-text">Pencemaran Air</div>
+          <div class="arrow">→</div>
+        </a>
+      </li>
+      <li>
+        <a href="tanah.html" class="article-card">
+          <div class="icon">🌱</div>
+          <div class="title-text">Pencemaran Tanah</div>
+          <div class="arrow">→</div>
+        </a>
+      </li>
+    </ul>
+
+    <div style="text-align: center;">
+      <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+    </div>
+  </div>
+
+</body>

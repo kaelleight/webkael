@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Quality Watch</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      /* Background gradasi langit yang luas dan bersih */
+      background: radial-gradient(circle at top right, #bbdefb, #f5f7fa);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #263238;
+      overflow: hidden;
+    }
+
+    .hero-card {
+      max-width: 700px;
+      width: 90%;
+      background: rgba(255, 255, 255, 0.35); /* Efek glassmorphism */
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 60px 40px;
+      border-radius: 40px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 30px 60px rgba(144, 164, 174, 0.2);
+      z-index: 10;
+    }
+
+    .badge {
+      background: #546e7a;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      color: #37474f;
+    }
+
+    p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #455a64;
+      margin-bottom: 40px;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 18px 45px;
+      background: #546e7a;
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      border-radius: 20px;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 10px 25px rgba(84, 110, 122, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05) translateY(-5px);
+      background: #263238;
+      box-shadow: 0 15px 35px rgba(38, 50, 56, 0.4);
+    }
+
+    /* Dekorasi elemen mengambang bertema udara */
+    .floating-cloud {
+      position: absolute;
+      font-size: 3rem;
+      z-index: 1;
+      opacity: 0.5;
+      animation: drift 10s ease-in-out infinite;
+    }
+
+    @keyframes drift {
+      0%, 100% { transform: translateX(0) translateY(0); }
+      50% { transform: translateX(30px) translateY(-15px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating-cloud" style="top: 15%; left: 15%;">☁️</div>
+  <div class="floating-cloud" style="bottom: 20%; right: 15%; animation-delay: 3s;">💨</div>
+  <div class="floating-cloud" style="top: 40%; right: 5%; animation-delay: 5s; font-size: 1.5rem;">✨</div>
+
+  <div class="hero-card">
+    <div class="badge">Clean Air Initiative</div>
+    <h1>Sky Watch Community</h1>
+<p>
+  Kami berkomitmen untuk memantau dan menjaga kualitas lingkungan secara menyeluruh, 
+  baik udara, air, maupun tanah, serta mengedukasi masyarakat tentang pentingnya 
+  hidup bersih dan ramah lingkungan. Mari bersama-sama mengurangi segala bentuk 
+  pencemaran demi menciptakan lingkungan yang sehat, nyaman, dan berkelanjutan 
+  bagi generasi masa depan.
+</p>
+
+    <a href="artikel.html" class="btn-primary">Baca Laporan Pencemaran →</a>
+  </div>
+
+</body>
